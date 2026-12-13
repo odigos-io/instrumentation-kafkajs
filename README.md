@@ -1,4 +1,10 @@
 # instrumentation-kafkajs
+
+> [!WARNING]
+> **This package is deprecated.** `@odigos/instrumentation-kafkajs` is no longer maintained, and no new versions will be published to npm.
+> The code now ships inside the [Odigos](https://github.com/odigos-io/odigos) Node.js agent, so Odigos users don't need to do anything.
+> If you use this package directly, switch to the upstream [`@opentelemetry/instrumentation-kafkajs`](https://www.npmjs.com/package/@opentelemetry/instrumentation-kafkajs).
+
 Nodejs OpenTelemetry instrumentation for kafkajs package in nodejs
 
 ## Background
